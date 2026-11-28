@@ -1,5 +1,7 @@
 # Project Icarus display functions
 
+//This assignment was largely assisted by AI; however, all parts were read over and understood (modestly) by me.
+
 This Arduino Uno sketch uses the four binary LEDs, LCD, and target dial in the supplied ENGR 2304 Tinkercad circuit. The countdown appears on the LCD, the LEDs, and the Serial Monitor. The dial reading and countdown operate independently.
 
 ## Run the simulation
