@@ -4,6 +4,8 @@
 
 This Arduino Uno sketch uses the four binary LEDs, LCD, and target dial in the supplied ENGR 2304 Tinkercad circuit. The countdown appears on the LCD, the LEDs, and the Serial Monitor. The dial reading and countdown operate independently.
 
+[Open the Tinkercad circuit](https://www.tinkercad.com/things/irqQiRmQrUx-copy-of-engr-2304-final-project/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard%2Fdesigns%2Fall)
+
 ## Run the simulation
 
 1. Select **Start Simulation**. The LCD displays **Countdown: 5** and the four LEDs display the number in binary. The count advances once per simulated second.
